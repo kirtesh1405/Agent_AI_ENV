@@ -1,0 +1,16 @@
+Agentic_RAG_Application/
+├── app.py
+├── .env
+├── requirements.txt
+├── assets/
+│   └── custom.css
+├── data/                     # Uploaded PDFs
+├── vectorstore/             # FAISS vector DBs per file
+├── callbacks/
+│   ├── upload_callbacks.py
+│   └── query_callbacks.py
+├── layout/
+│   └── layout.py
+├── utils/
+│   ├── pdf_utils.py
+│   └── rag_utils.py

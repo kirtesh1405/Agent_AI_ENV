@@ -1,0 +1,20 @@
+USER: Generate Summary
+
+AI: ⚠️ No content matched your similarity threshold. Try reducing it or rephrasing.
+
+USER: Generate Summary
+
+AI: {'query': 'Generate Summary', 'result': ' The summary should include the main points and key information from the context. It should be concise and accurately reflect the overall message of the text.'}
+
+USER: Generate Summary
+
+AI: {'query': 'Generate Summary', 'result': ' The context provided is about generating a summary.'}
+
+USER: Generate Summary
+
+AI: {'query': 'Generate Summary', 'result': ' The context provided does not contain enough information to generate a summary.'}
+
+USER: Generate Summary
+
+AI: {'query': 'Generate Summary', 'result': ' The context provided is about generating a summary.'}
+

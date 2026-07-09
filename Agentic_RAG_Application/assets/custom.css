@@ -1,0 +1,30 @@
+/* Chat container */
+#chat-history {
+  background-color: #222;
+  padding: 15px;
+  border-radius: 10px;
+  max-height: 500px;
+  overflow-y: scroll;
+  font-family: monospace;
+  border: 1px solid #555;
+}
+
+/* User message */
+.user-msg {
+  background-color: #004080;
+  color: rgb(199, 206, 209);
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  width: fit-content;
+}
+
+/* AI message */
+.ai-msg {
+  background-color: #303030;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  width: fit-content;
+}

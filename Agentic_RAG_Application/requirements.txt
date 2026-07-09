@@ -1,0 +1,10 @@
+dash
+openai
+langchain
+PyPDF2
+tiktoken
+faiss-cpu
+python-dotenv
+pandas
+numpy
+langchain-community
